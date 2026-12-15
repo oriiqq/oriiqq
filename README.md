@@ -64,9 +64,7 @@ I build security tools and automation to support investigations, enrich indicato
 
 ![Streak](https://streak-stats.demolab.com?user=oriiqq&background=0D0718&border=F741D5&ring=F739C0&fire=F739C0&currStreakLabel=09ECFE&currStreakNum=6CF9FB&sideNums=6CF9FB&sideLabels=38D7FD&dates=FC69F9)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=oriiqq&bg_color=0D0718&color=6CF9FB&line=F739C0&point=09ECFE&area=true&area_color=F741D5)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=oriiqq&theme=radical&no-bg=true&no-frame=true&column=4)
 
 </div>
 
