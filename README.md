@@ -10,6 +10,8 @@
 
 </div>
 
+![About Ori Dror in code](./about-code.svg)
+
 ## About me
 
 I'm a cybersecurity researcher specializing in digital forensics, incident response, cyber threat intelligence and proactive threat hunting. My work focuses on understanding adversary behavior, investigating security incidents and translating threat intelligence into actionable detections.
