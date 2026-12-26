@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="345" viewBox="0 0 1000 345" role="img" aria-label="Code-style introduction to Ori Dror"><rect x="1" y="1" width="998" height="343" rx="12" fill="#0C1110" stroke="#F6B75A" stroke-width="2"/><rect x="1" y="1" width="998" height="45" rx="12" fill="#17221B"/><path d="M1 45h998" stroke="#F6B75A" opacity=".55"/><circle cx="26" cy="23" r="6" fill="#F6B75A"/><circle cx="47" cy="23" r="6" fill="#A9E766"/><circle cx="68" cy="23" r="6" fill="#D1EAB2"/><g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" xml:space="preserve"><text x="92" y="29" font-size="15" fill="#D1EAB2">ori@security:~/about.py</text><text x="32" y="90"><tspan fill="#F6B75A">class</tspan><tspan fill="#A9E766"> AboutMe</tspan><tspan fill="#E3EBDD">:</tspan></text><text x="32" y="132"><tspan fill="#F6B75A">    name</tspan><tspan fill="#E3EBDD"> = </tspan><tspan fill="#D1EAB2">"Ori Dror"</tspan></text><text x="32" y="174"><tspan fill="#F6B75A">    role</tspan><tspan fill="#E3EBDD"> = </tspan><tspan fill="#D1EAB2">"Senior Security Researcher &amp; Threat Hunter"</tspan></text><text x="32" y="216"><tspan fill="#F6B75A">    focus</tspan><tspan fill="#E3EBDD"> = [</tspan><tspan fill="#D1EAB2">"DFIR"</tspan><tspan fill="#E3EBDD">, </tspan><tspan fill="#D1EAB2">"CTI"</tspan><tspan fill="#E3EBDD">, </tspan><tspan fill="#D1EAB2">"Threat Hunting"</tspan><tspan fill="#E3EBDD">]</tspan></text><text x="32" y="258"><tspan fill="#F6B75A">    build</tspan><tspan fill="#E3EBDD"> = [</tspan><tspan fill="#D1EAB2">"Detections"</tspan><tspan fill="#E3EBDD">, </tspan><tspan fill="#D1EAB2">"Security Tools"</tspan><tspan fill="#E3EBDD">]</tspan></text><text x="32" y="310" fill="#A9E766">    # Investigate. Understand. Detect.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img" aria-labelledby="title desc">
+<title id="title">Ori Dror — macOS Terminal profile</title>
+<desc id="desc">Terminal window introducing Ori Dror, his security research focus, and selected projects.</desc>
+<rect x="1" y="1" width="998" height="488" rx="12" fill="#1c1c1e" stroke="#505055" stroke-width="2"/>
+<path d="M13 1h974a12 12 0 0 1 12 12v36H1V13A12 12 0 0 1 13 1Z" fill="#303034"/>
+<path d="M1 49h998" stroke="#45454a"/>
+<circle cx="26" cy="25" r="7" fill="#ff5f57"/><circle cx="49" cy="25" r="7" fill="#febc2e"/><circle cx="72" cy="25" r="7" fill="#28c840"/>
+<text x="500" y="31" text-anchor="middle" fill="#d0d0d4" font-family="-apple-system, BlinkMacSystemFont, Helvetica, sans-serif" font-size="15" font-weight="600">ori — zsh — 100 × 28</text>
+<g font-family="SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20">
+<text x="30" y="96" fill="#7ccf9c">ori@macbook</text><text x="182" y="96" fill="#f0f0f2"> ~ % whoami</text>
+<text x="30" y="133" fill="#f0f0f2">Ori Dror</text>
+<text x="30" y="166" fill="#a6a6ad">Senior Security Researcher &amp; Threat Hunter</text>
+<text x="30" y="216" fill="#7ccf9c">ori@macbook</text><text x="182" y="216" fill="#f0f0f2"> ~ % cat focus.txt</text>
+<text x="30" y="254" fill="#e3e3e6">DFIR</text><text x="235" y="254" fill="#a6a6ad">incident response · host &amp; network forensics</text>
+<text x="30" y="287" fill="#e3e3e6">CTI</text><text x="235" y="287" fill="#a6a6ad">actor research · intelligence enrichment</text>
+<text x="30" y="320" fill="#e3e3e6">THREAT HUNTING</text><text x="235" y="320" fill="#a6a6ad">hypothesis-driven hunts · detections</text>
+<text x="30" y="370" fill="#7ccf9c">ori@macbook</text><text x="182" y="370" fill="#f0f0f2"> ~ % ls ~/projects</text>
+<text x="30" y="407" fill="#8ab4f8">TheAlchemist</text><text x="265" y="407" fill="#8ab4f8">DISSECT</text>
+<text x="30" y="457" fill="#7ccf9c">ori@macbook</text><text x="182" y="457" fill="#f0f0f2"> ~ % </text><rect x="250" y="439" width="11" height="23" fill="#d9d9db"/>
+</g>
+</svg>
