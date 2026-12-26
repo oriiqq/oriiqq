@@ -37,14 +37,6 @@ I investigate incidents from initial access through containment and recovery, st
 - **[TheAlchemist](https://github.com/oriiqq/TheAlchemist)** — deep PCAP analysis for malicious network activity.
 - **[DISSECT](https://github.com/oriiqq/DISSECT)** — Python security project.
 
-### 05 / GitHub telemetry
-
-<div align="center">
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=oriiqq&show_icons=true&bg_color=09121D&title_color=44E2E5&text_color=B9CDD9&icon_color=E15AB6&border_color=284357)
-
-</div>
-
 ---
 
 <div align="center"><sub>Investigate. Understand. Detect.</sub></div>
